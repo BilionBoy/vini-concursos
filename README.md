@@ -43,3 +43,7 @@ Ao trocar `style.css` ou `main.js`, aumentar o `?v=` no `index.html` (ex.: `?v=2
 ## WhatsApp
 
 Os links usam `https://wa.me/5569992684177?text=...`. Para trocar o número, substituir em `index.html`.
+
+## E-book
+
+A seção `#ebook` apresenta o Manual Definitivo da Aprovação, com arte enviada pelo cliente, conteúdo para SEMED/SEMUSA/IPAM e oferta de R$ 97,00 por R$ 47,99. A compra aponta para `https://go.hotmart.com/U108175466L?dp=1`; a alternativa de atendimento usa o WhatsApp (69) 99268-4177.
